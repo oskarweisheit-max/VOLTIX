@@ -1,0 +1,6 @@
+{
+  "name": "VOLTIX",
+  "description": "E-Scooter-Customization- und Diagnose-App für kompatible Xiaomi-, Ninebot- und Segway-Scooter mit echter Bluetooth-LE-Anbindung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
